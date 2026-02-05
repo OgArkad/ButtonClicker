@@ -1,0 +1,31 @@
+#mainScreen {
+    border-radius: 10px;
+    width: 60vh;
+    height: 90vh;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;      /* vertical */
+    justify-content: center;  /* horizontal */
+    display: flex;
+    flex-direction: column;
+}
+#ButtonToClick{
+    width: 20vh;
+    height: 5vh;
+    font-size: large;
+    font-family :'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: green;
+    border-radius: 10px;
+    margin: 5vh;
+}
+#ButtonToClick:active {
+  background: darkgreen;
+  transform: scale(1.2);
+  border-radius: 10px;
+}
+.clicker{
+    background-image: url(src/cursor.png);
+}
+#UpgradeOne{
+    background-color: aqua;
+}
